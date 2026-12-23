@@ -1,0 +1,44 @@
+.sound-display-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh; /* 让容器填满整个视口高度 */
+   }
+   
+   .sound-display-container .ant-list {
+    flex: 1; /* 让列表填充容器的剩余空间 */
+    overflow: auto; /* 如果内容过长，可滚动 */
+   }
+   
+   .sound-display-container .ant-list-item {
+    display: flex;
+    align-items: stretch; /* 让卡片填满列表项的高度 */
+   }
+   
+   .sound-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%; /* 让卡片填满列表项的高度 */
+   }
+   
+   .card-content {
+    display: flex;
+    align-items: center;
+    flex-grow: 1; /* 让内容填充卡片的剩余空间 */
+   }
+   
+   .audio-icon {
+    font-size: 40px;
+    color: #1890ff;
+    margin-right: 16px; /* 与其他内容保持间距 */
+   }
+   
+   .play-button {
+    margin-top: auto; /* 将按钮对齐到卡片的底部 */
+   }
+   
+   .pagination {
+    margin-top: 16px; /* 与列表保持间距 */
+    text-align: center; /* 分页居中显示 */
+   }
+   
+   

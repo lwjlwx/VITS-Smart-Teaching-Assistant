@@ -1,0 +1,95 @@
+alembic==1.12.0
+annotated-types==0.7.0
+anyio==3.7.1
+asyncmy==0.2.10
+audioread==3.0.1
+bcrypt==4.3.0
+certifi==2025.1.31
+cffi @ file:///C:/b/abs_29_b57if3f/croot/cffi_1736184144340/work
+charset-normalizer==3.4.1
+click @ file:///C:/b/abs_f9ihnt72pu/croot/click_1698129847492/work
+colorama @ file:///C:/b/abs_a9ozq0l032/croot/colorama_1672387194846/work
+comtypes==1.4.10
+conda-pack==0.8.1
+contourpy==1.3.2
+cryptography @ file:///C:/b/abs_ae5lrkywtg/croot/cryptography_1740577842775/work
+cycler==0.12.1
+decorator==4.4.2
+dnspython==2.7.0
+ecdsa==0.19.1
+email-validator==2.0.0
+exceptiongroup==1.2.2
+fastapi==0.103.1
+filelock==3.18.0
+Flask @ file:///C:/b/abs_efc024w7fv/croot/flask_1702980041157/work
+Flask-JWT-Extended @ file:///C:/b/abs_b3bpoewexl/croot/flask-jwt-extended_1668813503171/work
+Flask-Migrate==4.1.0
+Flask-SQLAlchemy @ file:///C:/b/abs_d5arjubk1y/croot/flask-sqlalchemy_1712567300781/work
+fonttools==4.57.0
+fsspec==2025.3.2
+gradio_client==1.8.0
+greenlet @ file:///C:/b/abs_bbl_18a2tm/croot/greenlet_1733860081977/work
+h11==0.14.0
+httpcore==1.0.7
+httpx==0.28.1
+huggingface-hub==0.30.1
+idna==3.10
+imageio==2.37.0
+imageio-ffmpeg==0.6.0
+itsdangerous @ file:///C:/b/abs_c4vwgdr5yn/croot/itsdangerous_1716533399914/work
+Jinja2 @ file:///C:/b/abs_920kup4e6u/croot/jinja2_1741711580669/work
+joblib==1.4.2
+kiwisolver==1.4.8
+lazy_loader==0.4
+librosa==0.11.0
+llvmlite==0.44.0
+lxml==5.3.2
+Mako==1.3.9
+MarkupSafe @ file:///C:/b/abs_a0ma7ge0jc/croot/markupsafe_1738584052792/work
+matplotlib==3.10.1
+moviepy==1.0.3
+msgpack==1.1.0
+mysql-connector-python==9.2.0
+numba==0.61.2
+numpy==2.2.4
+packaging==24.2
+passlib==1.7.4
+pillow==10.4.0
+platformdirs==4.3.7
+pooch==1.8.2
+proglog==0.1.11
+pyasn1==0.6.1
+pycparser @ file:///tmp/build/80754af9/pycparser_1636541352034/work
+pydantic==2.11.3
+pydantic_core==2.33.1
+PyJWT==2.6.0
+PyMySQL @ file:///C:/ci_310/pymysql_1643295949948/work
+pyparsing==3.2.3
+python-dateutil==2.9.0.post0
+python-dotenv==1.0.0
+python-jose==3.3.0
+python-multipart==0.0.20
+python-pptx==1.0.2
+python-pptx-interface==0.0.14
+pywin32==310
+PyYAML==6.0.2
+qiniu==7.16.0
+requests==2.32.3
+rsa==4.9
+scikit-learn==1.6.1
+scipy==1.15.2
+six==1.17.0
+sniffio==1.3.1
+soundfile==0.13.1
+soxr==0.5.0.post1
+SQLAlchemy==2.0.19
+starlette==0.27.0
+threadpoolctl==3.6.0
+tqdm==4.67.1
+typing-inspection==0.4.0
+typing_extensions @ file:///C:/b/abs_0ffjxtihug/croot/typing_extensions_1734714875646/work
+urllib3==2.3.0
+uvicorn==0.23.2
+websockets==15.0.1
+Werkzeug @ file:///C:/b/abs_c7bupijx2_/croot/werkzeug_1737448709012/work
+XlsxWriter==3.2.3

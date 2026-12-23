@@ -1,0 +1,81 @@
+.model-manager-container {
+    padding: 20px 0;
+  }
+  
+  .model-manager-container .ant-card {
+    transition: all 0.3s ease;
+  }
+  
+  .model-manager-container .ant-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  }
+  
+  .model-manager-container .ant-tabs-nav {
+    margin-bottom: 24px;
+  }
+  
+  .model-manager-container .ant-list-item {
+    margin-bottom: 16px;
+  }
+  
+  .model-manager-container .ant-pagination {
+    margin-top: 24px;
+  }
+  
+  .model-icon {
+    font-size: 36px;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .model-card-content {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 16px;
+  }
+  
+  .model-info {
+    flex: 1;
+    overflow: hidden;
+  }
+  
+  .model-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #888;
+    margin-top: 8px;
+  }
+  .model-card {
+    transition: all 0.3s ease;
+  }
+  
+  .model-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+  
+  .ant-card-actions {
+    background: rgba(250, 250, 250, 0.7) !important;
+  }.stat-card {
+    background: linear-gradient(to bottom right, #ffffff, #f0f5ff);
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    min-width: 120px;
+  }
+  
+  .model-card {
+    transition: all 0.3s ease;
+  }
+  
+  .model-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+  
+  .ant-card-actions {
+    background: rgba(250, 250, 250, 0.7) !important;
+  }
